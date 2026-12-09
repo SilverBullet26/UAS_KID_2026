@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Kunci privat dan password/passphrase (JANGAN PERNAH DI-COMMIT)
+kunci_privat.pem
+*.pem
+!kunci_publik_*.pem
+*password*
+*passphrase*
+.env
+
+# File hasil enkripsi & cache lokal
+*.enc
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
