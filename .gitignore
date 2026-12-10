@@ -235,3 +235,6 @@ kunci_privat.pem
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+junci_privat.pem
+*.enc
